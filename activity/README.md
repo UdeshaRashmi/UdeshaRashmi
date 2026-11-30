@@ -81,7 +81,7 @@
                 <strong>May 2026</strong>
               </a>
               <br/>
-              12 contributions
+              9 contributions
             </td>
             
             <td
@@ -92,7 +92,7 @@
                 <strong>April 2026</strong>
               </a>
               <br/>
-              5 contributions
+              4 contributions
             </td>
             
             <td

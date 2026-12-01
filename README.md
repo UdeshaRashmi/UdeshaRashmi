@@ -188,17 +188,17 @@ Here are some ideas to get you started:
 ## 📅 Monthly Contribution Activity
 
 <p align="center">
-  <a href="./activity/2026-11.md">
+  <a href="./activity/2026-12.md">
     <img
-      src="./activity/assets/2026-11.svg"
+      src="./activity/assets/2026-12.svg"
       width="95%"
-      alt="November 2026 GitHub Contributions"
+      alt="December 2026 GitHub Contributions"
     />
   </a>
 </p>
 
 <p align="center">
-  <a href="./activity/2026-11.md">
+  <a href="./activity/2026-12.md">
     <strong>← Previous / Next →</strong>
   </a>
 

@@ -11,6 +11,17 @@
               align="center"
               width="33%"
             >
+              <a href="./2026-12.md">
+                <strong>December 2026</strong>
+              </a>
+              <br/>
+              0 contributions
+            </td>
+            
+            <td
+              align="center"
+              width="33%"
+            >
               <a href="./2026-11.md">
                 <strong>November 2026</strong>
               </a>
@@ -28,7 +39,7 @@
               <br/>
               42 contributions
             </td>
-            
+            </tr><tr>
             <td
               align="center"
               width="33%"
@@ -39,7 +50,7 @@
               <br/>
               20 contributions
             </td>
-            </tr><tr>
+            
             <td
               align="center"
               width="33%"
@@ -61,7 +72,7 @@
               <br/>
               145 contributions
             </td>
-            
+            </tr><tr>
             <td
               align="center"
               width="33%"
@@ -72,7 +83,7 @@
               <br/>
               6 contributions
             </td>
-            </tr><tr>
+            
             <td
               align="center"
               width="33%"
@@ -94,7 +105,7 @@
               <br/>
               4 contributions
             </td>
-            
+            </tr><tr>
             <td
               align="center"
               width="33%"
@@ -105,7 +116,7 @@
               <br/>
               1 contributions
             </td>
-            </tr><tr>
+            
             <td
               align="center"
               width="33%"
@@ -114,7 +125,7 @@
                 <strong>February 2026</strong>
               </a>
               <br/>
-              30 contributions
+              12 contributions
             </td>
             
             <td
@@ -126,17 +137,6 @@
               </a>
               <br/>
               31 contributions
-            </td>
-            
-            <td
-              align="center"
-              width="33%"
-            >
-              <a href="./2025-12.md">
-                <strong>December 2025</strong>
-              </a>
-              <br/>
-              107 contributions
             </td>
             </tr>
 </table>
